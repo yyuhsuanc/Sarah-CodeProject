@@ -1,0 +1,12 @@
+1-1-east-inf
+streets 6
+beepers 1 2 1
+northsouthwalls 2 1 4
+northsouthwalls 3 3 4
+northsouthwalls 4 3 3
+northsouthwalls 5 2 3
+
+eastwestwalls 4 3 3
+eastwestwalls 2 4 4
+eastwestwalls 3 5 5
+eastwestwalls 1 6 6
